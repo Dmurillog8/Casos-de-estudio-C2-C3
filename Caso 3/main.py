@@ -23,12 +23,12 @@ def main():
     for nombre in nombres:
         persona = Persona(nombre)
         caja.agregar_persona(persona)
-        print(f"  >> {persona.nombre} toma un turno y espera.")
+        print(f"  >> #Turno {persona.turno} - {persona.nombre}toma un turno y espera.")
 
     print("\nCajero listo. Iniciando atención...\n")
     while not caja.esta_vacia():
         persona = caja.atender()
-        print(f"  [CAJERO] La persona {persona.nombre} ha sido atendida.")
+        print(f"  [CAJERO] #Turno {persona.turno} - {persona.nombre} ha sido atendida.")
 
     print("\nTodos los clientes han sido atendidos.")
 
